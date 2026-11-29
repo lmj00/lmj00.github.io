@@ -124,5 +124,6 @@
   "rfc-standards::rfc1939",
   "kubernetes::https://kubernetes.io/docs/concepts/overview/working-with-objects/",
   "postgresql::https://www.postgresql.org/docs/current/config-setting.html",
-  "kubernetes::https://kubernetes.io/docs/concepts/scheduling-eviction/"
+  "kubernetes::https://kubernetes.io/docs/concepts/scheduling-eviction/",
+  "rfc-standards::rfc3986"
 ]

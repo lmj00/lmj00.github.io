@@ -1,0 +1,8 @@
+{
+  "summary": "topic exchange의 * 와일드카드가 매치하는 라우팅 키 비교",
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "post": "2026-12-01-rabbitmq-exchange-메시지-라우팅의-핵심-개념과-동작-원리.md",
+  "assets": [
+    "2026-12-01-rabbitmq-exchange-메시지-라우팅의-핵심-개념과-동작-원리-c8d55936d4ff4e93-1.html"
+  ]
+}

@@ -129,5 +129,7 @@
   "kubernetes::https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
   "kubernetes::https://kubernetes.io/docs/concepts/storage/",
   "rabbitmq::docs/exchanges.md",
-  "rfc-standards::rfc1350"
+  "rfc-standards::rfc1350",
+  "postgresql::https://www.postgresql.org/docs/current/notation.html",
+  "rfc-standards::rfc862"
 ]

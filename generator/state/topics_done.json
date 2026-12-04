@@ -131,5 +131,6 @@
   "rabbitmq::docs/exchanges.md",
   "rfc-standards::rfc1350",
   "postgresql::https://www.postgresql.org/docs/current/notation.html",
-  "rfc-standards::rfc862"
+  "rfc-standards::rfc862",
+  "postgresql::https://www.postgresql.org/docs/current/views-overview.html"
 ]

@@ -1,0 +1,8 @@
+{
+  "summary": "같은 FOR ALL TABLES 게시를 카탈로그와 뷰로 조회하면 결과 행 수가 왜 다른가?",
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "post": "2026-12-04-postgresql-시스템-뷰-개요-table-53-1과-대표-뷰의-구조.md",
+  "assets": [
+    "2026-12-04-postgresql-시스템-뷰-개요-table-53-1과-대표-뷰의-구조-bf25790aa8b4b81c-1.html"
+  ]
+}

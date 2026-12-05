@@ -1,0 +1,8 @@
+{
+  "summary": "test Namespace의 Pod가 prod의 data Service를 찾을 때, namespace 미지정 조회는 실패하고 namespace 명시 조회는 성공한다.",
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "post": "2026-12-05-kubernetes-서비스-디스커버리-namespace-service-dns의-작동-원리.md",
+  "assets": [
+    "2026-12-05-kubernetes-서비스-디스커버리-namespace-service-dns의-작동-원리-bc49a84fccc931ab-1.html"
+  ]
+}

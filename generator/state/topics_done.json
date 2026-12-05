@@ -132,5 +132,6 @@
   "rfc-standards::rfc1350",
   "postgresql::https://www.postgresql.org/docs/current/notation.html",
   "rfc-standards::rfc862",
-  "postgresql::https://www.postgresql.org/docs/current/views-overview.html"
+  "postgresql::https://www.postgresql.org/docs/current/views-overview.html",
+  "kubernetes::https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/"
 ]

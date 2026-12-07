@@ -1,0 +1,8 @@
+{
+  "summary": "같은 kubelet v1.26+인데 런타임에 따라 노드 등록이 왜 실패할까?",
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "post": "2026-12-07-kubernetes-네트워킹의-구조-네트워크-모델-cri-cni-플러그인.md",
+  "assets": [
+    "2026-12-07-kubernetes-네트워킹의-구조-네트워크-모델-cri-cni-플러그인-f94709afc6ab0d9a-1.html"
+  ]
+}

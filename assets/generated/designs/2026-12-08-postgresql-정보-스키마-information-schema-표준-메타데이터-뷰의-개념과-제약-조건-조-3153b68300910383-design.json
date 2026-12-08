@@ -1,0 +1,8 @@
+{
+  "summary": "같은 스키마의 같은 제약 조건 이름이 뷰에 따라 구분 가능한가?",
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "post": "2026-12-08-postgresql-정보-스키마-information-schema-표준-메타데이터-뷰의-개념과-제약-조건-조.md",
+  "assets": [
+    "2026-12-08-postgresql-정보-스키마-information-schema-표준-메타데이터-뷰의-개념과-제약-조건-조-ef16fcbfc2e9cd50-1.html"
+  ]
+}

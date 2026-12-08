@@ -134,5 +134,6 @@
   "rfc-standards::rfc862",
   "postgresql::https://www.postgresql.org/docs/current/views-overview.html",
   "kubernetes::https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/",
-  "kubernetes::https://kubernetes.io/docs/concepts/services-networking/"
+  "kubernetes::https://kubernetes.io/docs/concepts/services-networking/",
+  "postgresql::https://www.postgresql.org/docs/current/information-schema.html"
 ]

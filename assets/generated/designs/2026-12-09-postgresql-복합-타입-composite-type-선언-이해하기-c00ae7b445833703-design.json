@@ -1,0 +1,8 @@
+{
+  "summary": "같은 복합 값인데 테이블 안과 밖에서 제약 적용이 왜 다른가?",
+  "model": "deepseek/deepseek-v4-flash-0731",
+  "post": "2026-12-09-postgresql-복합-타입-composite-type-선언-이해하기.md",
+  "assets": [
+    "2026-12-09-postgresql-복합-타입-composite-type-선언-이해하기-99b05b2e8bb32e32-1.html"
+  ]
+}
